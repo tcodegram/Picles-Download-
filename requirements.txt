@@ -1,0 +1,5 @@
+pyTelegramBotAPI>=4.22.1
+yt-dlp
+gallery-dl
+requests
+telethon
